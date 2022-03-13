@@ -1,1 +1,1 @@
-Welcome to the Rich-Presences wiki!
+Bienvenue sur le wiki !
